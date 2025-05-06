@@ -1,0 +1,114 @@
+.App {
+  font-family: sans-serif;
+}
+.Board {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 15px;
+  align-items: center;
+}
+
+.Title {
+  font-size: x-large;
+  font-weight: bolder;
+  text-align: center;
+}
+
+.Row {
+  display: flex;
+  gap: 5px;
+}
+.Box {
+  width: 50px;
+  height: 50px;
+  border: 1.5px solid black;
+  display: flex;
+  font-size: 26px;
+  font-weight: 600;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+
+.Matched {
+  animation-name: revealMatched;
+  animation-duration: 0.4s;
+  animation-fill-mode: forwards;
+  color: white;
+}
+
+.MisMatched {
+  animation-name: revealMisMatched;
+  animation-duration: 0.4s;
+  animation-fill-mode: forwards;
+  color: white;
+}
+
+.UnMatched {
+  animation-name: revealUnMatched;
+  animation-duration: 0.4s;
+  animation-fill-mode: forwards;
+  color: white;
+}
+
+@keyframes revealMatched {
+  from {
+    background-color: white;
+    transform: scale(1.1);
+    opacity: 0.5;
+  }
+  to {
+    background-color: green;
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes revealMisMatched {
+  from {
+    background-color: white;
+    transform: scale(1.1);
+    opacity: 0.5;
+  }
+  to {
+    background-color: orange;
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes revealUnMatched {
+  from {
+    background-color: white;
+    transform: scale(1.1);
+    opacity: 0.5;
+  }
+  to {
+    background-color: grey;
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.StartMessage {
+  margin-top: 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.ButtonContainer {
+  margin-top: 36px;
+  display: flex;
+  border: 1px solid black;
+  justify-content: center;
+  align-items: center;
+}
+
+.GameStartButton {
+  background-color: yellowgreen;
+  font-size: 26px;
+  border: 1px solid yellow;
+}
